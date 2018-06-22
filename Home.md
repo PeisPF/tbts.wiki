@@ -7,7 +7,7 @@ Download GIT: https://git-scm.com/downloads
 
 Download TortoiseGIT: https://tortoisegit.org/download/
 
-Per chi svipuppa codice e puo' averlo gratis consiglio di scaricare ReSharper:
+Per chi sviluppa codice e puo' averlo gratis consiglio di scaricare ReSharper:
 https://www.jetbrains.com/resharper/buy/#edition=discounts
 
 
