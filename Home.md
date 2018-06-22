@@ -10,5 +10,11 @@ Download TortoiseGIT: https://tortoisegit.org/download/
 Per chi sviluppa codice e puo' averlo gratis consiglio di scaricare ReSharper:
 https://www.jetbrains.com/resharper/buy/#edition=discounts
 
+# Project management tools
+* Trello board: https://trello.com/b/CVveKnre/sviluppo
+* Slack chat: https://peispf.slack.com/messages
+
+
+
 
 
