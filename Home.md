@@ -1,14 +1,9 @@
-# How to start
-This should be the first thing you read about the project
+# Guide
+Queste guide indicano come iniziare a lavorare sul progetto
 
-Download Unity: https://store.unity.com/download/thank-you?thank-you=personal&os=win&nid=790
-
-Download GIT: https://git-scm.com/downloads
-
-Download TortoiseGIT: https://tortoisegit.org/download/
-
-Per chi sviluppa codice e puo' averlo gratis consiglio di scaricare ReSharper:
-https://www.jetbrains.com/resharper/buy/#edition=discounts
+* [GIT](https://github.com/PeisPF/tbts/wiki/Guida-al-checkout-iniziale-di-GIT)
+* [Usare GIT](https://github.com/PeisPF/tbts/wiki/Git-workflow)
+* [Unity & VS] (https://github.com/PeisPF/tbts/wiki/Guida-al-setup-dell'ambiente-di-sviluppo)
 
 # Project management tools
 * Trello board: https://trello.com/b/CVveKnre/sviluppo
