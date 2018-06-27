@@ -10,7 +10,7 @@ Queste guide indicano come iniziare a lavorare sul progetto
 * Slack chat: https://peispf.slack.com/messages
 
 # Meetings
-
-
+* [Agenda e Meeting minutes 20/06/2018](https://github.com/PeisPF/tbts/wiki/Agenda-e-Meeting-minutes-20-06-2018)
+* [Agenda 27/06/2018](https://github.com/PeisPF/tbts/wiki/Agenda-e-Meeting-minutes-27-06-2018)
 
 
