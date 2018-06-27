@@ -34,5 +34,3 @@ Miano (solo ascolto)
 - Il gioco sarà in 3d isometrico, quindi gli sprite saranno modelli 3d animati.
 
 Abbiamo anche parlato della possibilità a lungo termine di sfruttare l'idea di miano (modelli del personaggio che diventano più raffinati/più dark/più pucciosi per riflettere la progressione e/o le scelte morali) e l'idea è stata approvata, con la consapevolezza che ovviamente dovremo lavorarci sopra e ripulirla. Il task assegnato a Valerio è proprio questo, elaborare su questo concetto e vedere cosa possiamo tirarne fuori
-
-Non abbiamo ancora deciso una data per una prossima riunione, ne parleremo qui
