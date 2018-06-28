@@ -9,6 +9,7 @@
 ## Partecipanti
 - Iacopo
 - Matteo
+- Michele (connessione ballerina dal treno)
 - Teto (solo ascolto)
 - Valerio (ultimi 20 minuti)
 
