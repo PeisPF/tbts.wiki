@@ -8,3 +8,7 @@ La parte del playable test non funziona, almeno con il mio Unity devo per forza 
 
 Blog con esempi di codice UnitTest:
 [link](https://blogs.unity3d.com/2014/07/28/unit-testing-at-the-speed-of-light-with-unity-test-tools)
+
+Altro blog con spiegazione su come poter testare i MonoBehaviour (i.e. player): [link](https://blogs.unity3d.com/2014/06/03/unit-testing-part-2-unit-testing-monobehaviours/).
+
+Da quello che ho capito bisogna implementare dei controller. Io proporrei anche di introdurre degli interactor tra oggetti e player per poter testare piu' facilmente la logica e ridurre le interdipendenze tra player e oggetti.
