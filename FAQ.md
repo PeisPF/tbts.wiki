@@ -9,5 +9,7 @@ Time.deltaTime() è una funzione statica che permette di recuperare il tempo tra
 **Come faccio ad instanziare un prefab/resource?**
 
 `Object obj = Resources.Load("Cube"); //carico il prefab per nome`
+
 `GameObject go = (GameObject)Instantiate(obj); //lo istanzio ad un GameObject. Questo è equivalente a trascinare il prefab sulla schermata dall'editor`
+
 `go.transform.position = new Vector3(x, y, z) + this.transform.position; //lo piazzo in una posizione x,y,z relativa alla posizione dell'oggetto su cui risiede lo script`
