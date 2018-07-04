@@ -7,6 +7,6 @@ Più complesse sono le seconde, prendiamo ad esempio lo spostamento da un tile a
 Time.deltaTime() è una funzione statica che permette di recuperare il tempo trascorso dalla renderizzazione dell'ultimo frame da parte del motore di Unity. Il metodo Update() porta con se un problema: non si può contare sul fatto che venga chiamato ad intervalli regolari, in quanto ad un calo o un incremento degli FPS corrisponde un cambiamento della frequenza con cui il metodo viene invocato. Per risolvere a questo problema senza utilizzare il metodo FixedUpdate() (che viene invece chiamato a intervalli regolari, ma dipendenti dalle impostazioni della fisica del gioco), ogni vettore di spostamento viene moltiplicato per Time.deltaTime() ogni volta che sia necessario avere un movimento "fluido" a prescindere dal framerate
 
 **Come faccio ad instanziare un prefab/resource?**
-Object obj = Resources.Load("Cube"); //carico il prefab per nome
-GameObject go = (GameObject)Instantiate(obj); //lo istanzio ad un GameObject. Questo è equivalente a trascinare il prefab sulla schermata dall'editor
-go.transform.position = new Vector3(x, y, z) + this.transform.position; //lo piazzo in una posizione x,y,z relativa alla posizione dell'oggetto su cui risiede lo script
+`Object obj = Resources.Load("Cube"); //carico il prefab per nome`
+`GameObject go = (GameObject)Instantiate(obj); //lo istanzio ad un GameObject. Questo è equivalente a trascinare il prefab sulla schermata dall'editor`
+`go.transform.position = new Vector3(x, y, z) + this.transform.position; //lo piazzo in una posizione x,y,z relativa alla posizione dell'oggetto su cui risiede lo script`
