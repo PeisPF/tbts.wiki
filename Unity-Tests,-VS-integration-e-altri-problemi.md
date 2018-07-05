@@ -14,3 +14,9 @@ Altro esempio di separazione tra logica e UI: [link](https://stackoverflow.com/q
 Altro blog con spiegazione su come poter testare i MonoBehaviour (i.e. player): [link](https://blogs.unity3d.com/2014/06/03/unit-testing-part-2-unit-testing-monobehaviours/).
 
 Da quello che ho capito bisogna implementare dei controller. Io proporrei anche di introdurre degli interactor tra oggetti e player per poter testare piu' facilmente la logica e ridurre le interdipendenze tra player e oggetti.
+
+# Aggiungere una referenza per librerie esterne
+
+Esempio per aggiungere NSubstitute: [link](https://stackoverflow.com/questions/48875798/add-reference-is-missing-in-visual-studio-2017-when-using-with-unity-3d-need-n/48877619)
+
+
